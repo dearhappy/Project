@@ -218,12 +218,21 @@
 
     .helper-note {
       margin-top: 14px;
-      font-size: 13px;
-      color: var(--muted);
+      font-size: 13.5px;
+      color: var(--text);
       background: var(--subtle);
       border: 1px solid var(--border);
+      border-left: 3px solid var(--navy);
       border-radius: 8px;
-      padding: 10px 14px;
+      padding: 12px 14px;
+      display: grid;
+      gap: 6px;
+    }
+
+    .helper-note a {
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: underline;
     }
 
     h2 {
@@ -517,7 +526,12 @@
       </div>
 
       <div class="helper-note">
-        <strong>WhatsApp यूज़र्स के लिए टिप:</strong> अगर डाउनलोड शुरू न हो, तो ऊपर दाईं ओर <strong>3 डॉट्स (⋮) → Open in Chrome</strong> चुनें और फिर डाउनलोड बटन पर टैप करें।
+        <div>
+          <strong>Unable to download?</strong> Please <strong>contact your admin</strong> or open <a href="https://siteamns.vercel.app/" target="_blank" rel="noopener">siteamns.vercel.app</a> directly in <strong>Chrome</strong>.
+        </div>
+        <div>
+          <strong>डाउनलोड नहीं हो रहा है?</strong> अगर आप पुराने ऐप या WhatsApp से खोल रहे हैं और डाउनलोड नहीं हो रहा, तो कृपया <strong>अपने एडमिन (Admin) से संपर्क करें</strong> या Chrome ब्राउज़र में सीधे <a href="https://siteamns.vercel.app/" target="_blank" rel="noopener">siteamns.vercel.app</a> खोलें।
+        </div>
       </div>
     </section>
 
@@ -622,7 +636,7 @@
           Download DPR App (APK)
         </a>
         <!-- Replace 91XXXXXXXXXX with your 10-digit mobile number with 91 -->
-        <a class="btn-outline" href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20mujhe%20DPR%20App%20install%20karne%20mein%20madad%20chahiye" target="_blank" rel="noopener">
+        <a class="btn-outline" href="https://wa.me/918007389008?text=Hi%2C%20mujhe%20DPR%20App%20install%20karne%20mein%20madad%20chahiye" target="_blank" rel="noopener">
           Support on WhatsApp
         </a>
       </div>
